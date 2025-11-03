@@ -1,0 +1,233 @@
+@charset "UTF-8";
+
+html {
+    font-size: 18px;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0px;
+    background-color: rgb(199, 181, 161);
+    box-sizing: border-box; 
+
+    display: grid;
+    grid-template-columns: auto minmax(900px, 1200px) auto;
+    grid-template-rows: 130px 70px auto 200px;
+    grid-template-areas:
+        "header header header"
+        "nav      nav     nav"
+        "main    main    main"
+        "footer footer footer";
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgb(199, 181, 161);
+    font-size: x-large;
+}
+
+nav ul {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: none;
+    text-align: center;
+    line-height: 0;
+    margin: 0;
+    padding: 30px;
+}
+
+nav li {
+    display: inline;
+    margin-right: 6rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: rgb(73, 51, 30);
+}
+
+nav a:hover {
+    color: rgb(54, 107, 24);
+    transition: 0.4s;
+}
+
+nav a.actualPage {
+    color: rgb(47, 70, 29);
+}
+
+.local-nav {
+    text-align: center;
+    background-color: rgb(199, 181, 161);
+    height: min-content;
+}
+
+.local-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(133, 207, 72);
+}
+
+.local-nav li {
+    display: inline-block;
+    margin: 40px;
+    background-color: rgb(199, 181, 161);
+    padding: 20px 20px;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+
+.local-nav li:hover {
+    background-color: rgb(170, 145, 116);
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.local-nav li a {
+    text-decoration: none;
+    color: rgb(73, 51, 30);
+}
+
+.local-nav li.actualSubPage {
+    background-color: rgb(47, 70, 29);
+}
+
+#form {
+    text-align: left;
+    padding: 50px;
+    color: rgb(134, 92, 52);
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgb(199, 181, 161);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#form input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+#form button {
+    background-color: #865c34;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#form button:hover {
+    background-color: #634523;
+}
+
+header {
+    grid-area: header;
+    background-image: url(../img/leavessplash.jpg);
+    background-size: cover;
+    width: 100%;
+    position: relative;
+}
+
+header img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+}
+
+main {
+    grid-area: main;
+    background-color: rgb(133, 207, 72);
+    padding: 20px;
+    text-align: center;
+}
+
+.startpage {
+    display: flex;
+    align-items: center; /* Centrera elementen vertikalt */
+    max-width: 1100px; /* Anpassa bredden efter behov */
+    font-size: 22px;
+}
+
+img {
+    max-width: 100%; /* Säkerställ att bilden inte överskrider dess förälders bredd */
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.product {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    max-width: 1100px;
+    background-color: rgb(199, 181, 161);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: larger;
+    text-align: left;
+}
+
+.productimg {
+    max-width: 100%;
+    padding: 20px;
+    margin: 0;
+    transition: transform 0.2s;
+}
+
+.productimg:hover {
+    transform: scale(1.2);
+}
+
+footer {
+    grid-area: footer;
+    background-image: url(../img/leavessplash.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    color: white;
+}
+
+.column {
+    flex: 1;
+    margin: 0 10px;
+}
+
+h1, p {
+    color: rgb(73, 51, 30);
+    text-align: center;
+}
+
+h2, h3 {
+    color: rgb(134, 92, 52);
+}
+
+h4 {
+    color: white;
+}
+
+ol {
+    list-style: decimal;
+    display: block;
+    line-height: 1.5rem;
+}
+
+hr {
+    color: white;
+}
+
+img {
+    max-width: 100%;
+    margin: auto;
+}
